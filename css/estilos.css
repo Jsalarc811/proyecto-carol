@@ -1,0 +1,928 @@
+body {
+    margin: 0;
+}
+*, *::before, ::after {
+    box-sizing: border-box;
+}
+.cabezote {
+    background-color: #f4d4e5;
+    padding: 10px 0;
+}
+section {
+    padding: 100px 0;
+}
+.contenedor {
+    width: 80%;
+    margin: auto;
+}
+.flex {
+    display: flex;
+}
+.jcsb {
+    justify-content: space-between;
+}
+.jcc {
+    justify-content: center;
+}
+.jcs {
+    justify-content: start;
+}
+.fdc {
+    flex-direction: column;
+}
+.fdr {
+    flex-direction: row;
+}
+.aic {
+    align-items: center;
+}
+.ais {
+    align-items: stretch;
+}
+.clara {
+    background-color: #fff2e6;
+}
+.rosa {
+    background-color: #f4d4e5;
+}
+.naranja {
+    background-color: #fab99358;
+}
+/* HEADER */
+.cabezote .contenedor {
+    margin: auto;
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: center;
+    align-items: center;
+    gap: 80px;
+}
+.bmenu ul {
+    list-style-type: none;
+    padding: 0%;
+    margin: 0%;
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+.bmenu ul li a {
+    color: #ee3d32;
+    text-decoration: none;
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+    font-size: 16px;
+    transition: .5s;
+}
+.bmenu ul li a:hover {
+    color: #000000;
+}
+.logo {
+    width: 12%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: .5s;
+}
+.logo:hover {
+    scale: 1.25;
+}
+.logo img {
+    width: 100%;
+    height: auto;
+    display: flex;
+}
+/* PRIMERA SECCIÓN */
+.introduc {
+    width: 100%;
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: center;
+    align-items: center;
+}
+.texto_en_columna {
+    width: 35%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.entradilla {
+    font-family: "Cookie", cursive;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    text-align: center;
+    font-size: 30px;
+    color: #ee3d32;
+    margin: 0px 0px 5px 0px;
+}
+.entradilla h1 {
+    margin: 0%;
+}
+.parrafos {
+    width: 90%;
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 100;
+    font-style: normal;
+    text-align: center;
+    color: #000000;
+    font-size: 18px;
+}
+.foto {
+    max-width: 60%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#tarta {
+    max-width: 100%;
+}
+#local {
+    max-width: 100%;
+}
+.sabor_a_hogar {
+    background-image: url(../image/galletas.jpg);
+    opacity: 86%;
+    height: 100vh;
+    background-size: cover;
+    background-attachment: fixed;
+    padding: 1px 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.titulos_en_fondo {
+    font-family: "Cookie", cursive;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 50px;
+    color: #fff2e6;
+}
+.parrafos_fondo{
+    width: 50%;
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 300;
+    font-style: normal;
+    text-align: center;
+    font-size: 20px;
+    color: #fff2e6;
+    border-radius: 15px;
+    padding: 20px 20px;
+}
+.favs {
+    width: 100%;
+    display: flex;
+    flex-wrap: nowrap;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.titulos {
+    font-family: "Cookie", cursive;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 50px;
+    color: #ee3d32;
+    margin: 0px;
+}
+.mini_contenedores_postres {
+    width: 80%;
+    display: flex;
+    flex-wrap: nowrap;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+}
+.foto_producto {
+    width: 90%;
+}
+.subtitulos {
+    font-family: "Cookie", cursive;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 40px;
+    text-align: center;
+    margin: 10px 0 5px;
+}
+.texto_producto {
+    width: 90%;
+    text-align: center;
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 100;
+    font-style: normal;
+    text-align: center;
+    margin: 0%;
+}
+.boton {
+    width: 20%;
+    background-color: #fab9938a;
+    padding: 5px;
+    margin: 1%;
+    border-radius: 50px;
+    transition: .5s;
+    box-shadow: 4px 4px 8px rgba(0, 0, 0, 0.23);
+}
+.boton:hover {
+    transform: scale(110%);
+}
+.boton a {
+    text-decoration: none;
+    color:#ee3d32;
+}
+.boton:hover a {
+    color: #000000;
+}
+.texto_boton {
+    text-align: center;
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 100;
+    font-style: normal;
+    text-align: center;
+    font-size: 16px;
+}
+.una_pizca {
+    background-image: url(../image/rollos_de_canela.jpg);
+    opacity: 90%;
+    height: 100vh;
+    background-size: cover;
+    background-attachment: fixed;
+    padding: 1px 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.negro {
+    background-color: #00000050;
+    border-radius: 15px;
+}
+.crema {
+    background-color: #fff2e636;
+}
+.abuelita {
+    width: 40%;
+}
+.abuelita img {
+    width: 100%;
+}
+h2 {
+    margin: 0px 0 20px;
+}
+.boton1 {
+    width: 60%;
+    background-color: #fab9938a;
+    padding: 5px;
+    margin: 1%;
+    border-radius: 50px;
+    transition: .5s;
+    box-shadow: 4px 4px 8px rgba(0, 0, 0, 0.23);
+}
+.boton1:hover {
+    transform: scale(110%);
+}
+.boton1 a {
+    text-decoration: none;
+    color:#ee3d32;
+}
+.boton1:hover a {
+    color: #000000;
+}
+.texto_boton {
+    text-align: center;
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 100;
+    font-style: normal;
+    text-align: center;
+    font-size: 16px;
+}
+.boton2 {
+    width: 23%;
+    background-color: #fab9938a;
+    padding: 5px;
+    margin: 1%;
+    border-radius: 50px;
+    transition: .5s;
+    box-shadow: 4px 4px 8px rgba(0, 0, 0, 0.23);
+}
+.boton2:hover {
+    transform: scale(110%);
+}
+.boton2 a {
+    text-decoration: none;
+    color:#ee3d32;
+}
+.boton2:hover a {
+    color: #000000;
+}
+.texto_boton {
+    text-align: center;
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 100;
+    font-style: normal;
+    text-align: center;
+    font-size: 16px;
+}
+.iconos {
+    width: 15%;
+}
+.redes {
+    color: #ee3d32;
+    font-size: 40px;
+    margin: 20px 0px 0px 0px;
+}
+.redes:hover {
+    color: #fab893;
+    scale: 1.25;
+}
+.bandera {
+    padding: 30px;
+}
+.bandera h2 {
+    color: #ee3d32;
+    font-family: "Cookie", cursive;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+    text-align: center;
+    font-size: 45px;
+}
+.bandera p {
+    color: #ee3d32;
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 100;
+    font-style: normal;
+    text-align: center;
+    font-size: 20px;
+    margin: 5px;
+}
+/* FOOTER */
+.footer {
+    background-color: #ee3d32;
+    padding: 50px;
+}
+.footer .contenedor {
+    gap: 20px;
+}
+.cont_abue {
+    width: 80%;
+    gap: 50px;
+}
+.abuelita_rosa {
+    width: 20%;
+}
+.columna {
+    width: 80%;
+    color: #fff2e6;
+}
+.columna h2 {
+    font-family: "Cookie", cursive;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 50px;
+    margin: 0 0 10px;
+}
+.columna p {
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 100;
+    font-style: normal;
+    font-size: 16px;
+    margin: 2px;
+    text-align: center;
+}
+.doble_columna {
+    gap: 50px;
+    width: 61%;
+    color:#f4d4e5
+}
+.explora h3 {
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+    font-size: 25px;
+}
+.explora ul {
+    list-style-type: none;
+    padding: 0%;
+    margin: 0%;
+    gap: 50px;
+}
+.explora li {
+    margin: 0px 0px 8px 0px;
+}
+.explora ul li a {
+    color: #fff2e6;
+    text-decoration: none;
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 100;
+    font-style: normal;
+    font-size: 16px;
+}
+.explora ul li a:hover {
+    color: #000000;
+}
+.conecta h3 {
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+    font-size: 25px;
+}
+.conecta li {
+    margin: 0px 0px 8px 0px;
+}
+.conecta ul {
+    list-style-type: none;
+    padding: 0%;
+    margin: 0%;
+}
+.conecta ul li a {
+    color: #fff2e6;
+    text-decoration: none;
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 100;
+    font-style: normal;
+    font-size: 16px;
+}
+.sociales {
+    font-size: 20px;
+    transition: .5s;
+}
+.sociales:hover {
+    scale: 1.15;
+    color: #000000;
+}
+.derechos {
+    color: #fff2e6;
+    width: 80%;
+}
+.derechos h3 {
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+    font-size: 20px;
+}
+.derechos h4 {
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 100;
+    font-style: normal;
+    font-size: 16px;
+    margin: 0%;
+}
+.hero .contenedor {
+    width: 100%;
+}
+/* POSTRES */
+
+/* SECCIÓN DEL CARRUSEL */
+.seccion-carrusel {
+    width: 100%;
+    padding: 60px 5%;
+    text-align: center;
+}
+
+/* CONTENEDOR */
+.carrusel-contenedor {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* VENTANA */
+.carrusel {
+    width: 100%;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+/* PISTA */
+.carrusel-pista {
+    display: flex;
+    transition: transform 0.6s ease;
+}
+
+/* CADA SLIDE */
+.carrusel-slide {
+    min-width: 100%;
+    height: 450px;
+}
+
+.carrusel-slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* FLECHAS */
+.flecha {
+    background: #492D25;
+    color: white;
+    border: none;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    font-size: 20px;
+    cursor: pointer;
+    flex-shrink: 0;
+    transition: 0.3s;
+}
+
+.flecha:hover {
+    background: #A87967;
+    transform: scale(1.1);
+}
+
+/* INDICADORES */
+.indicadores {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 25px;
+}
+
+.indicador {
+    width: 10px;
+    height: 10px;
+    background: #D8C5BB;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.indicador.activo {
+    background: #492D25;
+    width: 25px;
+    border-radius: 10px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .carrusel-slide {
+        height: 280px;
+    }
+
+    .carrusel-contenedor {
+        gap: 8px;
+    }
+
+    .flecha {
+        width: 35px;
+        height: 35px;
+        font-size: 15px;
+    }
+}
+.titulo-carrusel {
+    font-family: "Cookie", cursive;
+    font-weight: 600;
+    font-style: normal;
+    font-size: 60px;
+    color: #ee3d32;
+    margin: 0px;
+    max-width: 1100px;
+    width: 100%;
+}
+.descripcion-carrusel {
+    text-align: center;
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 100;
+    font-size: 16px;
+    font-style: normal;
+    text-align: center;
+    margin: 20px;
+    color: #000000;
+    max-width: 980px;
+}
+.titulo {
+    font-family: "Cookie", cursive;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 50px;
+    color: #ee3d32;
+    margin: 0px;
+    padding: 0%;
+}
+hr {
+    border: 2px solid #ee3d32;
+    width: 100%;
+    margin:  -3% 0% 5% 0%;
+}
+.tarjetas {
+    flex-wrap: wrap;
+    align-items: stretch;
+    gap: 15px;
+    padding: 0%;
+}
+.trj {
+    width: 32%;
+    background-color: #f4d4e5;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+    margin: 2px;
+    border-radius: 10px;
+}
+.trj img {
+    width: 98%;
+    border-radius: 10px;
+}
+.trj h2 {
+    width: 98%;
+}
+.trj p {
+    width: 98%;
+    font-size: 14px;
+}
+.trj .boton {
+    width: 80%;
+    padding: 10px;
+    margin: 2%;
+}
+.trj .boton h3 {
+    margin: 0%;
+}
+/* TARJETAS CAFÉ */
+.trja {
+    width: 32%;
+    background-color: #f4d4e5;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+    margin: 2px;
+    border-radius: 10px;
+}
+
+.trja img {
+    width: 98%;
+    height: 330px;
+    object-fit: contain;
+    border-radius: 10px;
+    background-color: white;
+}
+
+.trja h2 {
+    width: 98%;
+}
+.trja p {
+    width: 98%;
+    font-size: 14px;
+    font-weight: 200;
+}
+.trja .boton {
+    width: 80%;
+    padding: 10px;
+    margin: 2%;
+}
+.trja .boton h3 {
+    margin: 0%;
+}
+
+/* NOSOTROS */
+.una_historia {
+    background-image: url(../image/fuego.jpg);
+    opacity: 86%;
+    height: 100vh;
+    background-size: cover;
+    background-attachment: fixed;
+    padding: 1px 0;
+}
+.una_historia .titulos_en_fondo {
+    font-family: "Cookie", cursive;
+    font-weight: 600;
+    font-style: normal;
+    font-size: 70px;
+    color: #fff2e6;
+    margin: 5px;
+}
+.una_historia .parrafos_fondo {
+    width: 60%;
+    margin: 5px;
+}
+.como_nace .texto_en_columna {
+    width: 50%;
+}
+.como_nace .texto_en_columna .parrafos {
+    width: 85%;
+}
+.horno {
+    width: 50%;
+}
+.horno img {
+    max-width: 100%;
+    border-radius: 45px;
+}
+.esencia {
+    border-radius: 0 0 145px 145px;
+    box-shadow: 4px 4px 8px rgba(0, 0, 0, 0.406);
+}
+.esencia .contenedor hr {
+    border: 2px solid #ee3d32;
+    width: 90%;
+    margin: 5px;
+}
+.esencia .parrafos {
+    margin: 5px;
+}
+.esencia .titulos {
+    font-size: 80px;
+    font-weight: 600;
+}
+.nuestra_abuelita {
+    background-image: url(../image/fachada_casa.jpg);
+    opacity: 86%;
+    height: 100vh;
+    background-size: cover;
+    background-attachment: fixed;
+    display: flex;
+    justify-content: center;
+}
+.abuelita {
+    width: 35%;
+}
+.abuelita img {
+    width: 100%;
+}
+.nuestra_abuelita .texto_en_columna {
+    width: 50%;
+}
+.nuestra_abuelita .parrafos_fondo{
+    width: 100%;
+}
+.nuestra_abuelita .contenedor {
+    gap: 50px;
+}
+.bmenu ul li a.actual {
+    color:#000000
+}
+/* CONTACTO */
+ .contacto {
+    margin: 0;
+    color: #ee3d32;
+    font-family: "Montserrat", sans-serif;
+}
+.info {
+    width: 43%;
+}
+.info .titulos {
+    font-weight: 600;
+}
+
+.imagen-contacto {
+    width: 52%;
+}
+
+.imagen-contacto img {
+    width: 100%;
+    height: 400px;
+    object-fit: contain;
+    display: block;
+}
+
+.intro {
+    max-width: 340px;
+    margin-top: 35px;
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+.contenido {
+    margin-top: 25px;
+}
+
+.contenido p {
+    margin-bottom: 13px;
+    font-size: 20px;
+}
+.contenido .iconos {
+    gap: 20px;
+    margin: 0%;
+}
+
+.contenido .horarios {
+    font-size: 12px;
+    margin-top: -7px;
+    margin-bottom: 25px;
+}
+
+.social-links {
+    display: flex;
+    gap: 10px;
+    margin-top: 38px;
+}
+
+.social-links a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 25px;
+    height: 25px;
+    background-color: #e6e3d7;
+    font-weight: bold;
+}
+
+.locacion h2 {
+    display: flex;
+    justify-content: center;
+    color: #ee3d32;
+    font-family: "Cookie", cursive;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-size: 70px;
+    font-style: normal;
+    margin-bottom: 18px;
+}
+
+.mapa {
+    width: 100%;
+    height: 400px;
+}
+.contacto .contenedor {
+    width: 88%;
+    margin:auto;
+    margin-right: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 5%;
+}
+/* CATEGORIAS */
+.categorias{
+    display: flex;
+    justify-content: space-between;
+    font-family: "Montserrat", sans-serif;
+    gap: 50px;
+    margin: auto;
+    margin-bottom: 40px;
+}
+.categorias a:hover{
+    background-color: #e24c3c;
+    color: white;
+}
+.categorias a{
+    width: 20%;
+    padding: 12px;
+    text-align: center;
+    text-decoration: none;
+    color: #e24c3c;
+    border: 2px solid #e24c3c;
+    border-radius: 7px;
+    font-weight: bold;
+}
+.categorias a.categoria_activa {
+    background-color: #d90000;
+    color: white;
+}
+/* TARJETA CONTACTO */
+.trjta{
+    margin: 24px;
+    width: 30%;
+    position: relative;
+}
+.trjta img{
+    width: 100%;
+}
+
+.trjta h3{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    font-family: "Montserrat", sans-serif;
+    font-size: 30px;
+    color: white;
+    transform: translate(-50%, 40px);
+    margin: 0;
+    opacity: 0;
+    transition: all .5s;
+}
+.trjta:hover h3{
+    opacity: 1;
+    transform: translate(-50%, -50%);
+}
+.trjta:hover img{
+    filter: blur(5px)
+}
+.un_antojo .contenedor .titulos hr {
+    margin:  -2% 0% 5% 0%;
+}

@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>POSTRES | MAILLARD</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Carol Alarcón">
+    <meta name="description" content=" Encuentra aquí todos nuestros postres">
+    <link rel="shortcut icon" href="image/favicon.png" type="image/x-icon">
+    <link rel="stylesheet" href="css/estilos.css">
+    <link href="https://fonts.googleapis.com/css2?family=Petit+Formal+Script&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cookie&display=swap" rel="stylesheet">
+    <!-- LINK DE FONTAWSOME -->
+    <link rel="stylesheet" href="css/all.min.css">
+
+</head>
+
+<body>
+    <header class="cabezote">
+        <div class="contenedor">
+            <div class="logo">
+                <a href="index.html"><img src="image/LOGO_MAILLARD.png" alt=""></a>
+            </div>
+            <nav class="bmenu">
+                <ul>
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a class="actual" href="postres.html">POSTRES</a></li>
+                    <li><a href="cafeteria.html">CAFETERÍA</a></li>
+                    <li><a href="nosotros.html">NOSOTROS</a></li>
+                    <li><a href="merch.html">MERCH</a></li>
+                    <li><a href="contacto.html">CONTACTO</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="seccion-carrusel naranja flex jcc fdc aic">
+
+        <h1 class="titulo-carrusel">
+            Pequeños momentos de dulzura hechos con amor.
+        </h1>
+        <p class="descripcion-carrusel">
+            En Maillard creemos que siempre hay una buena razón para disfrutar de algo dulce. Por eso, preparamos
+            postres que combinan sabor, dedicación y pequeños detalles para hacer de cada bocado un momento especial.
+            Descubre nuestra variedad de sabores y encuentra tu próximo antojo favorito.
+        </p>
+
+        <div class="carrusel-contenedor">
+
+            <button class="flecha anterior" id="anterior">
+                &#10094;
+            </button>
+
+            <div class="carrusel">
+                <div class="carrusel-pista" id="pista">
+
+                    <div class="carrusel-slide">
+                        <img src="image/torta_carrusel.jpg" alt="Torta de chocolate">
+                    </div>
+
+                    <div class="carrusel-slide">
+                        <img src="image/cheesecake_carrusel.jpg" alt="Cheesecake">
+                    </div>
+
+                    <div class="carrusel-slide">
+                        <img src="image/milhoja_carrusel.jpg" alt="Milhoja">
+                    </div>
+
+                    <div class="carrusel-slide">
+                        <img src="image/rollos_carrusel.jpg" alt="Rollos de canela">
+                    </div>
+
+                </div>
+            </div>
+
+            <button class="flecha siguiente" id="siguiente">
+                &#10095;
+            </button>
+
+        </div>
+
+        <div class="indicadores" id="indicadores">
+            <span class="indicador activo"></span>
+            <span class="indicador"></span>
+            <span class="indicador"></span>
+            <span class="indicador"></span>
+        </div>
+
+    </section>
+
+    <section class="un_antojo clara">
+        <div class="contenedor">
+            <div class="titulos flex jcs fdc">
+                <h2>
+                    Postres
+                </h2>
+                <hr>
+            </div>
+            <div class="tarjetas flex fdr jcsb aic">
+                <div class="trj">
+                    <img src="image/chocolate2.jpg" alt="nuestra torta de chocolate">
+                    <h2 class="subtitulos">
+                        Torta de Chocolate
+                    </h2>
+                    <p class="texto_producto">
+                        Esponjosa y llena de sabor, con una intensa combinación de chocolate que conquista a quienes
+                        disfrutan de los pequeños placeres dulces.
+                    </p>
+                    <div class="boton flex jcc texto_boton">
+                        <a href="#">
+                            <h3>
+                                Compra uno! <i class="fa-solid fa-cart-shopping"></i>
+                            </h3>
+                        </a>
+                    </div>
+                </div>
+                <div class="trj">
+                    <img src="image/milhoja.jpg" alt="Nuestra Milhoja">
+                    <h2 class="subtitulos">
+                        Milhoja
+                    </h2>
+                    <p class="texto_producto">
+                        Delicadas capas de hojaldre acompañadas de un relleno cremoso que crean una combinación
+                        irresistible de texturas y dulzura en cada bocado.
+                    </p>
+                    <div class="boton flex jcc texto_boton">
+                        <a href="#">
+                            <h3>
+                                Compra uno! <i class="fa-solid fa-cart-shopping"></i>
+                            </h3>
+                        </a>
+                    </div>
+                </div>
+                <div class="trj">
+                    <img src="image/rollos_de_canela_2.1.jpg" alt="nuestros Rollos de Canela">
+                    <h2 class="subtitulos">
+                        Rollos de Canela
+                    </h2>
+                    <p class="texto_producto">
+                        Suaves y esponjosos, con el inconfundible aroma de la canela y un delicado toque dulce que
+                        convierte cada bocado en un momento especial.
+                    </p>
+                    <div class="boton flex jcc texto_boton">
+                        <a href="#">
+                            <h3>
+                                Compra uno! <i class="fa-solid fa-cart-shopping"></i>
+                            </h3>
+                        </a>
+                    </div>
+                </div>
+                <div class="trj">
+                    <img src="image/galletas2.jpg" alt="nuestras Galletas">
+                    <h2 class="subtitulos">
+                        Galletas
+                    </h2>
+                    <p class="texto_producto">
+                        Doradas por fuera, suaves por dentro y con trocitos de chocolate en cada mordisco. Un clásico
+                        irresistible para quienes aman los pequeños antojos.
+                    </p>
+                    <div class="boton flex jcc texto_boton">
+                        <a href="#">
+                            <h3>
+                                Compra uno! <i class="fa-solid fa-cart-shopping"></i>
+                            </h3>
+                        </a>
+                    </div>
+                </div>
+                <div class="trj">
+                    <img src="image/cheesecake.jpg" alt="nuestro Cheesecake">
+                    <h2 class="subtitulos">
+                        Cheesecake
+                    </h2>
+                    <p class="texto_producto">
+                        Suave y cremoso, con una delicada textura y una base crujiente que crean el equilibrio perfecto
+                        entre dulzura y frescura en cada bocado.
+                    </p>
+                    <div class="boton flex jcc texto_boton">
+                        <a href="#">
+                            <h3>
+                                Compra uno! <i class="fa-solid fa-cart-shopping"></i>
+                            </h3>
+                        </a>
+                    </div>
+                </div>
+                <div class="trj">
+                    <img src="image/brownies.jpg" alt="nuestros Brownies">
+                    <h2 class="subtitulos">
+                        Brownies
+                    </h2>
+                    <p class="texto_producto">
+                        Suaves por dentro y con un intenso sabor a chocolate, son pequeños antojos perfectos para
+                        disfrutar y compartir en cualquier momento.
+                    </p>
+                    <div class="boton flex jcc texto_boton">
+                        <a href="#">
+                            <h3>
+                                Compra uno! <i class="fa-solid fa-cart-shopping"></i>
+                            </h3>
+                        </a>
+                    </div>
+                </div>
+                <div class="trj">
+                    <img src="image/pie_de_manzana.jpg" alt="nuestro Pie de Manzana">
+                    <h2 class="subtitulos">
+                        Pie de Manzana
+                    </h2>
+                    <p class="texto_producto">
+                        Una deliciosa mezcla de manzanas dulces y especias, envuelta en una masa dorada y crujiente que
+                        transmite calidez en cada bocado.
+                    </p>
+                    <div class="boton flex jcc texto_boton">
+                        <a href="#">
+                            <h3>
+                                Compra uno! <i class="fa-solid fa-cart-shopping"></i>
+                            </h3>
+                        </a>
+                    </div>
+                </div>
+                <div class="trj">
+                    <img src="image/torta_zanahoria.jpg" alt="nuestra torta de Zanahoria">
+                    <h2 class="subtitulos">
+                        Torta de Zanahoria
+                    </h2>
+                    <p class="texto_producto">
+                        Esponjosa y húmeda, con un delicado toque de especias y una cubierta cremosa que complementa
+                        cada porción con mucho sabor.
+                    </p>
+                    <div class="boton flex jcc texto_boton">
+                        <a href="#">
+                            <h3>
+                                Compra uno! <i class="fa-solid fa-cart-shopping"></i>
+                            </h3>
+                        </a>
+                    </div>
+                </div>
+                <div class="trj">
+                    <img src="image/muffins.jpg" alt="nuestros Muffins de Arándanos">
+                    <h2 class="subtitulos">
+                        Muffins de Arándanos
+                    </h2>
+                    <p class="texto_producto">
+                        Esponjosos, suaves y llenos de pequeños frutos que aportan un toque ligeramente ácido. Una
+                        opción deliciosa para acompañar tus momentos favoritos.
+                    </p>
+                    <div class="boton flex jcc texto_boton">
+                        <a href="#">
+                            <h3>
+                                Compra uno! <i class="fa-solid fa-cart-shopping"></i>
+                            </h3>
+                        </a>
+                    </div>
+                </div>
+                <div class="trj">
+                    <img src="image/volcan_de_chocolate.jpg" alt="nuestra Volcán de chocolate">
+                    <h2 class="subtitulos">
+                        Volcán de Chocolate
+                    </h2>
+                    <p class="texto_producto">
+                        Un suave pastel de chocolate con un centro fundido que sorprende al primer corte. Intenso,
+                        delicado y perfecto para los amantes del chocolate.
+                    </p>
+                    <div class="boton flex jcc texto_boton">
+                        <a href="#">
+                            <h3>
+                                Compra uno! <i class="fa-solid fa-cart-shopping"></i>
+                            </h3>
+                        </a>
+                    </div>
+                </div>
+                <div class="trj">
+                    <img id="tres_leches" src="image/tres_leches.jpg" alt="nuestra torta de Tres Leches">
+                    <h2 class="subtitulos">
+                        Torta Tres Leches
+                    </h2>
+                    <p class="texto_producto">
+                        Un bizcocho suave y esponjoso, bañado en una mezcla de tres leches que le aporta una textura
+                        húmeda y cremosa, perfecta para disfrutar de un dulce momento.
+                    </p>
+                    <div class="boton flex jcc texto_boton">
+                        <a href="#">
+                            <h3>
+                                Compra uno! <i class="fa-solid fa-cart-shopping"></i>
+                            </h3>
+                        </a>
+                    </div>
+                </div>
+                <div class="trj">
+                    <img src="image/pie_de_limon.jpg" alt="nuestro Pie de Limón">
+                    <h2 class="subtitulos">
+                        Pie de Limón
+                    </h2>
+                    <p class="texto_producto">
+                        Una base crujiente acompañada de un relleno suave y cremoso con el toque cítrico del limón. El
+                        equilibrio perfecto entre frescura y dulzura.
+                    </p>
+                    <div class="boton flex jcc texto_boton">
+                        <a href="#">
+                            <h3>
+                                Compra uno! <i class="fa-solid fa-cart-shopping"></i>
+                            </h3>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="bandera rosa">
+        <div class="contenedor flex fdc jcc aic">
+            <h2>
+                Un dulce siempre es una buena idea.
+            </h2>
+            <p>
+                Cada postre tiene algo especial que contar. En Maillard queremos acompañarte con sabores que despierten
+                sonrisas, creen recuerdos y llenen tus días de dulzura.
+            </p>
+        </div>
+    </section>
+    <footer>
+        <section class="footer">
+            <div class="contenedor flex jcc fdc aic">
+                <div class="columna flex jcc fdc aic">
+                    <h2>
+                        Repostería hecha con amor
+                    </h2>
+                    <p>
+                        Un espacio donde la dulzura, la tradición y la calidez del hogar se encuentran en cada
+                        detalle.
+                    </p>
+                </div>
+                <div class="cont_abue flex jcc fdr aic">
+                    <img class="abuelita_rosa" src="image/abuelita_rosada.png" alt="personaje">
+                    <div class="doble_columna flex jcc fdr">
+                        <div class="explora flex fdc jcs">
+                            <h3>
+                                Explora Maillard
+                            </h3>
+                            <ul>
+                                <li><a href="index.html">Home</a></li>
+                                <li><a href="postres.html">Postres</a></li>
+                                <li><a href="cafeteria.html">Cafetería</a></li>
+                                <li><a href="nosotros.html">Nosotros</a></li>
+                                <li><a href="merch.html">Merch</a></li>
+                                <li><a href="contacto.html">Contacto</a></li>
+                            </ul>
+                        </div>
+                        <div class="conecta flex fdc jcs">
+                            <h3>
+                                Conecta con nosotros
+                            </h3>
+                            <ul>
+                                <li><a href="https://www.instagram.com/carol_.alarcon?stkn=MXdpZWoxZ24xYzF3dA%3D%3D&utm_source=qr"
+                                        target="_blank"><i
+                                            class="fa-brands fa-instagram sociales"></i>@maillard.reposteria</a>
+                                </li>
+                                <li><a href="https://www.tiktok.com/es/" target="_blank"><i
+                                            class="fa-brands fa-tiktok sociales"></i>@maillard.reposteria</a>
+                                </li>
+                                <li><a href="https://www.facebook.com/?locale=es_LA" target="_blank"><i
+                                            class="fa-brands fa-facebook-f sociales"></i>Maillard Repostería </a>
+                                </li>
+                                <li><a href="#" target="_blank"><i
+                                            class="fa-regular fa-envelope sociales"></i>Maillard.rpst@gmail.com</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="derechos flex fdc jcc aic">
+                    <h3>
+                        Hecho con amor, pensado para compartir.
+                    </h3>
+                    <h4>
+                        © 2026 Maillard. Todos los derechos reservados. Carol Alarcon y Emi Sayas
+                    </h4>
+                </div>
+            </div>
+        </section>
+    </footer>
+
+    <script src="js/jquery-1.12.4.js"></script>
+    <script src="js/slick.min.js"></script>
+    <script>
+        $('.slider').slick({
+            autoplay: true,
+            autoplaySpeed: 3000,
+            arrowa: false,
+            slidesToShow: 2,
+        });
+    </script>
+    <script>
+
+        const pista = document.getElementById("pista");
+const slides = document.querySelectorAll(".carrusel-slide");
+const puntos = document.querySelectorAll(".indicador");
+const anterior = document.getElementById("anterior");
+const siguiente = document.getElementById("siguiente");
+
+let indice = 0;
+
+function mostrarSlide() {
+    pista.style.transform = `translateX(-${indice * 100}%)`;
+
+    puntos.forEach((punto, i) => {
+        punto.classList.toggle("activo", i === indice);
+    });
+}
+
+siguiente.addEventListener("click", () => {
+    indice++;
+
+    if (indice >= slides.length) {
+        indice = 0;
+    }
+
+    mostrarSlide();
+});
+
+anterior.addEventListener("click", () => {
+    indice--;
+
+    if (indice < 0) {
+        indice = slides.length - 1;
+    }
+
+    mostrarSlide();
+});
+
+// CLIC EN LOS INDICADORES
+puntos.forEach((punto, i) => {
+    punto.addEventListener("click", () => {
+        indice = i;
+        mostrarSlide();
+    });
+});
+
+    </script>
+</body>
+
+</html>
